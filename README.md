@@ -62,7 +62,7 @@
     <td width="50%" valign="top">
       <a href="https://letsbuilt.vercel.app"><img src="assets/letsbuilt.jpg" alt="LetsBuilt" /></a>
       <h3>LetsBuilt</h3>
-      Construction management platform: projects, teams and progress in one dashboard, with secure auth and type-safe data.
+      A launch platform for developers: post your project, get votes from the community, and go live once an admin approves it.
       <br/><br/>
       <code>Next.js</code> <code>TypeScript</code> <code>Clerk</code> <code>Drizzle</code> <code>Neon</code>
       <br/><br/>
